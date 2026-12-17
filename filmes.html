@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+    <style>
+        body {
+            background: radial-gradient(circle at top, #2a0d12 0%, #0d0f14 65%);
+            color: #f8f9fa;
+        }
+
+        .filme-card {
+            background: linear-gradient(145deg, #161922 0%, #0d0f14 100%);
+            color: #f8f9fa;
+            border: 1px solid rgba(220, 53, 69, 0.45);
+            border-radius: 0;
+            clip-path: polygon(18px 0, 100% 0,
+                    100% calc(100% - 18px), calc(100% - 18px) 100%,
+                    0 100%, 0 18px);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .filme-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 24px rgba(220, 53, 69, 0.25);
+        }
+
+        .filme-card .card-img-top {
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container py-4">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h1 class="h2 fw-bold text-danger mb-0">Filmes da franquia</h1>
+            <a href="index.html" class="btn btn-outline-light btn-sm fw-bold">← Voltar</a>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+
+            <div class="col-12 md:col-4">
+                <div class="card filme-card h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRUBw8BsjjpDOPAYp22nloNG2zJf-A_Aszd0L4BDJUTA&s=10"
+                        class="card-img-top" alt="Vingadores: Doomsday">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Vingadores: Doomsday</h5>
+                        <p class="card-text text-light opacity-75 small">
+                            Um novo perigo está chegando e nem mesmo os maiores heróis estão preparados.
+                        </p>
+                        <a href="https://www.disneyplus.com/pt-br/browse/entity-cd10fc29-79fe-457d-8ff7-e69bfa264cd5"
+                            class="btn btn-danger btn-sm mt-auto fw-bold">Assistir trailer</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 md:col-4">
+                <div class="card filme-card h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAWAvR1fsocPPHY3Q3YPhO96oCY4uio78_19YxBrgv1_S3_F8Df-cuiAs&s=10"
+                        class="card-img-top" alt="Vingadores: Ultimato">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Vingadores: Ultimato</h5>
+                        <p class="card-text text-light opacity-75 small">
+                            Os heróis enfrentam as consequências dos acontecimentos anteriores e tentam salvar o
+                            universo.
+                        </p>
+                        <a href="https://www.disneyplus.com/pt-br/browse/entity-b39aa962-be56-4b09-a536-98617031717f"
+                            class="btn btn-danger btn-sm mt-auto fw-bold">Assistir</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 md:col-4">
+                <div class="card filme-card h-100">
+                    <img src="https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a0e828-94e8-7d6d-8244-96a2ab68186c/compose?aspectRatio=1.78&format=webp&width=1200"
+                        class="card-img-top" alt="Vingadores: Guerra Infinita">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Vingadores: Guerra Infinita</h5>
+                        <p class="card-text text-light opacity-75 small">
+                            Thanos começa sua busca pelas Joias do Infinito.
+                        </p>
+                        <a href="https://www.disneyplus.com/pt-br/browse/entity-9a136e06-852a-41bf-b71d-fa061cb43225"
+                            class="btn btn-danger btn-sm mt-auto fw-bold">Assistir</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 md:col-4">
+                <div class="card filme-card h-100">
+                    <img src="https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/7e68e9cf-f749-4425-8dc7-b89e84c14685/compose?aspectRatio=1.78&format=webp&width=1200"
+                        class="card-img-top" alt="Capitão América: Guerra Civil">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Capitão América: Guerra Civil</h5>
+                        <p class="card-text text-light opacity-75 small">
+                            A divisão entre os heróis coloca antigos aliados em lados opostos.
+                        </p>
+                        <a href="https://www.disneyplus.com/pt-br/browse/entity-2bd19267-1387-4b51-98e6-5189ff28e9c9"
+                            class="btn btn-danger btn-sm mt-auto fw-bold">Assistir</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 md:col-4">
+                <div class="card filme-card h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIru5EmXdL3aBl9bR5pBOFslqgujL_qVp4EcNyGBmqfw&s=10"
+                        class="card-img-top" alt="Vingadores: Era de Ultron">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Vingadores: Era de Ultron</h5>
+                        <p class="card-text text-light opacity-75 small">
+                            Uma inteligência artificial ameaça a humanidade e obriga a equipe a se unir novamente.
+                        </p>
+                        <a href="https://www.disneyplus.com/pt-br/browse/entity-42329b99-0953-4f1a-9420-a0dbf7733e95"
+                            class="btn btn-danger btn-sm mt-auto fw-bold">Assistir</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>
